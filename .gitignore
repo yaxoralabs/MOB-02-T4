@@ -1,0 +1,25 @@
+# Mobile Dependencies & Native Caches
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
